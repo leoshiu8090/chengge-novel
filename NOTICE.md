@@ -1,0 +1,41 @@
+# NOTICE：上游来源与授权署名
+
+成哥小说工坊（chengge-novel）是作者 leoshiu8090 在吸收下列公开技能
+的方法后，原创改写而成的个人技能。文中表达均为重新撰写，未整段或
+整句复制上游原文；本技能不是任何上游项目的官方合并版，与上游作者
+无隶属关系，也不代表上游作者的立场。
+
+## 方法来源
+
+1. **Oh Story**（zenstory-ai/oh-story-claudecode）
+   - 用到的部分：长篇拆文的方法思路（story-long-analyze）与去 AI 味
+     的方法思路（story-deslop）。
+   - 授权：MIT License。
+   - 仓库：https://github.com/zenstory-ai/oh-story-claudecode
+
+2. **阿序AI 长篇小说工作流**（axu-novel，阿序）
+   - 用到的部分：开书五步、项目档案、候选与正文分离、作者采用后
+     回写等长篇工作流的方法思路。
+   - 授权：CC BY-NC 4.0；原作者另有额外许可，允许用其技能辅助独立
+     创作小说并商业发表（不含商业分发或转售技能本身）。
+   - 仓库：https://github.com/asass-11/axu-novel
+   - 说明：为尊重其非商业限制，本技能整体亦采用 CC BY-NC 4.0，
+     并沿用「辅助创作的小说可商业发表、技能本身不得商用」的口径。
+
+3. **阿序短篇小说**（axu-short-story，阿序）
+   - 用到的部分：1–3 万字单篇的选题、故事卡、试水场、场景推进、
+     审改与改编卡等方法思路。
+   - 授权：MIT License。
+   - 仓库：https://github.com/asass-11/axu-short-story
+
+4. **novel-deconstruct**（QQ-L-XX/novel-deconstruct）
+   - 用到的部分：定量拆文扫描的指标思路（句长、短句/长句占比、
+     对话占比、疲劳词密度等），只学方法，脚本为本地原创实现。
+   - 授权：MIT License。
+   - 仓库：https://github.com/QQ-L-XX/novel-deconstruct
+
+## 本技能的授权
+
+本技能整体采用 CC BY-NC 4.0，另有作者授予的额外许可：用本技能
+辅助创作的小说作品可以商业发表，技能本身不得商用或售卖。
+详见 LICENSE。
