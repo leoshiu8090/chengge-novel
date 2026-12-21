@@ -34,6 +34,18 @@
    - 授权：MIT License。
    - 仓库：https://github.com/QQ-L-XX/novel-deconstruct
 
+5. **humanizer-skill**（Aboudjem/humanizer-skill）
+   - 用到的部分：结构标记显式评分、先引用原文再改、事实保全核查等
+     方法思路，本地化为八维结构评分（100 分）。
+   - 授权：MIT License。
+   - 仓库：https://github.com/Aboudjem/humanizer-skill
+
+6. **sepia**（Nanako0129/sepia）
+   - 用到的部分：30 特征叙事诊断表、五组分遍诊断协议、向人类分布
+     校准与过度矫正报告等方法思路（其特征源自 StoryScope 研究）。
+   - 授权：MIT License。
+   - 仓库：https://github.com/Nanako0129/sepia
+
 ## 本技能的授权
 
 本技能整体采用 CC BY-NC 4.0，另有作者授予的额外许可：用本技能
